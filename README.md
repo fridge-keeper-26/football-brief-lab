@@ -1,6 +1,6 @@
-사이트: https://jinseok-individual.github.io/football-brief-lab/
-
 아침에 축구 소식을 보려는 사람이, 국내/해외 버튼을 누르면, 그 구분의 기사 제목 카드가 날짜 최신순으로 보인다.
+
+사이트: https://jinseok-individual.github.io/football-brief-lab/
 
 # 국내외 축구 이슈 브리핑 — 주경야독 2026 개인 학습 프로젝트
 
